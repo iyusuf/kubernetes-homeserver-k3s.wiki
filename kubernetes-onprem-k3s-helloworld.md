@@ -1,6 +1,6 @@
 ### Step-by-Step Guide to Building Your Web Application
 
-This tutorial will guide you through building a full-stack web application with the components you requested, using Kubernetes, Docker, Python, FastAPI, PostgreSQL, Let's Encrypt, CloudFlare, and Vue.js.
+This tutorial will guide you through building a full-stack web application with the components you requested, using Kubernetes, Docker, Python, FastAPI, PostgreSQL.
 
 ## Install Kubernetes K3s and Docker 
 [Installation instruction is provided in another wiki page](K3S-Kubernetes-Installation-and-Configuration)
