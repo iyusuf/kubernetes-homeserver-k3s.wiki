@@ -58,3 +58,6 @@ kubectl get ingress --all-namespaces
 kubectl get configmaps --all-namespaces
 kubectl get secrets --all-namespaces
 kubectl get pvc --all-namespaces
+
+## Namespaces
+kubectl config set-context $(kubectl config current-context) --namespace=<< the name space you want to make default >>
