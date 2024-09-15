@@ -9,7 +9,7 @@ kubectl create secret docker-registry docker-secret \
     --docker-username=iqbal.yusuf.dipu@outlook.com \
     --docker-password=************************ \
     --docker-email=iqbal.yusuf.dipu@outlook.com \
-    --namespace=barebone-html
+    --namespace=tinyweb3tier
 
 
 - Add the secret in deployment yaml.
@@ -19,7 +19,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: pg-db
-  namespace: barebone-html
+  namespace: tinyweb3tier
 spec:
   replicas: 1
   selector:
@@ -72,7 +72,7 @@ apiVersion: v1
 kind: Secret
 metadata:
   name: docker-secret
-  namespace: barebone-html
+  namespace: tinyweb3tier
 data:
   .dockerconfigjson: aXFiYWwueXVzdWYuZGlwdUBvdXRsb29rLmNvbTp0JTNGNnBzIWUvR2YyP18=
 type: kubernetes.io/dockerconfigjson

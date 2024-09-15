@@ -13,23 +13,30 @@ This tutorial will guide you through building a full-stack web application with 
   ```bash
   kubectl apply -f namespace-serviceaccount.yaml 
   ```
-  **NOTE**: If you receive a service account 'default' not found or something, please uncomment lines in yaml file and run it again.
+-   **NOTE**: If you receive a service account 'default' not found or something, please uncomment lines in yaml file and run it again.
 
-  Check if namespace was created
+- Check if namespace was created
 
-```bash
-  > kubectl get namespaces
+  ```bash
+  kubectl get namespaces
+  ```
+
+- You should get an output as follows:
+
+  ```bash
   NAME              STATUS   AGE
   barebone-html     Active   2m52s
   default           Active   5d5h
   kube-node-lease   Active   5d5h
   kube-public       Active   5d5h
   kube-system       Active   5d5h
-```
+  ```
 
 ## Set Up PostgreSQL Database**
 
-1. **Create a Dockerfile for PostgreSQL**:
+- Change directory to dbserver
+
+- **Create a Dockerfile for PostgreSQL**:
 
     ```dockerfile
       FROM postgres:14
@@ -40,7 +47,8 @@ This tutorial will guide you through building a full-stack web application with 
       COPY init.sql /docker-entrypoint-initdb.d/
     ```
 
-2. **Create an `init.sql` file**:
+- **Create an `init.sql` file**:
+  
    ```sql
     -- Create the persons table
     CREATE TABLE persons (
@@ -56,7 +64,7 @@ This tutorial will guide you through building a full-stack web application with 
 
    ```
 
-**Build and Push the PostgreSQL Docker Image**:
+- **Build and Push the PostgreSQL Docker Image**:
 
 Change directory to 'dbserver' and invoke following commands.
 

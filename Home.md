@@ -21,7 +21,7 @@ The Wiki pages and code base are serving as my personal work journal and notes t
 This project has been a great learning experience, and I'm documenting everything through Wiki pages in the repository to help others who might want to follow a similar journey.
 
 ## Table of Content:
-- **[K3S Hello World with 3 Tier Web Application](kubernetes-onprem-k3s-helloworld)**
+- **[Deploy Tiny Web 3 Tier](deploy-tiny-web-3-tier)**
 - **[FastAPI with Kubernetes K3s](fastapi_with_kubernetes)**
 - **[Enable SSL/TLS with Let's Encrypt + CloudFlare + K3s](lets_encrypt_with_kubernetes_cloudflare)**
 - **[How to use private docker repository from k3s](private_docker_repository_with_k3s)**
