@@ -1,9 +1,6 @@
-Postgres with Docker and Docker Hub registry
+# How to create a PostgreSQL database using Docker and Kubernetes
 
-
-# Here’s how you can create a `Dockerfile` that sets up a PostgreSQL database with a `persons` table.
-
-### Step 1: Create the `Dockerfile`
+## Step 1: Create the `Dockerfile`
 
 Create a file named `Dockerfile` in your project directory with the following content:
 
@@ -20,7 +17,7 @@ ENV POSTGRES_DB=yourdatabase
 COPY init.sql /docker-entrypoint-initdb.d/
 ```
 
-### Step 2: Create the SQL Script (`init.sql`)
+## Step 2: Create the SQL Script (`init.sql`)
 
 In the same directory as the `Dockerfile`, create a file named `init.sql` with the following content:
 
@@ -32,7 +29,7 @@ CREATE TABLE persons (
 );
 ```
 
-### Step 3: Build the Docker Image
+## Step 3: Build the Docker Image
 
 To build the Docker image with PostgreSQL and the `persons` table, run the following command in the directory containing your `Dockerfile` and `init.sql`:
 
@@ -40,7 +37,7 @@ To build the Docker image with PostgreSQL and the `persons` table, run the follo
 docker build -t my-postgres-image .
 ```
 
-### Step 4: Run the Docker Container
+## Step 4: Run the Docker Container
 
 After building the image, you can run a container based on this image:
 
