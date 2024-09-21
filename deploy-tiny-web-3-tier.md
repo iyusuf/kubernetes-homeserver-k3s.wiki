@@ -27,7 +27,7 @@ This tutorial will guide you through building a full-stack web application with 
 
   ```bash
   NAME              STATUS   AGE
-  barebone-html     Active   2m52s
+  tinyweb3tier     Active   2m52s
   default           Active   5d5h
   kube-node-lease   Active   5d5h
   kube-public       Active   5d5h
@@ -285,7 +285,7 @@ Here's a step-by-step guide to creating and running your FastAPI app named `fast
 - Verify services got deployed to Kubernetes
 
    ```bash
-  ❯ k get services -n barebone-html
+  ❯ k get services -n tinyweb3tier
   NAME                      TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE
   fastapi-backend-service   NodePort    10.43.175.125   <none>        8080:30099/TCP   8s
   pg-db-service             ClusterIP   10.43.82.122    <none>        5432/TCP         20m
