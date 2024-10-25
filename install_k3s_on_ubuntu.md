@@ -15,7 +15,7 @@
 # Install k3s
 ## Read "Quick Setup" to install K3s. 
 
-- [Quick Setup](https://www.devopsschool.com/blog/a-basic-k3s-tutorial-for-kubernetes/)
+- [Quick Setup](https://docs.k3s.io/quick-start)
 
 - [ Optional ][Setup lightweight Kubernetes with K3s](https://pgillich.medium.com/setup-lightweight-kubernetes-with-k3s-6a1c57d62217)
 
