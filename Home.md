@@ -22,5 +22,5 @@ This project has been a great learning experience, and I'm documenting everythin
 
 ## Table of Content:
 
-- **[Deploy Tiny Web 3 Tier](deploy-tiny-web-3-tier)**
+- **[Install K3S in Ubuntu](install_k3s_on_ubuntu)**
 
